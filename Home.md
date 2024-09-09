@@ -1,0 +1,5 @@
+Welcome to the Kaban wiki!
+Hi guys, I am a graduate of telecommunications engineering. Here I only provide some simulations about the basics of python and MATLAB that I learned during college. Can this be included in my portfolio? I just think simply whether I have developed during college until now. However, I am still looking for a job that suits what I am doing now and my major. I hope I get a good job in the future.
+
+Can I write it as an emotional outburst on Kaban Wiki?
+I feel sorry for myself, because until now I still can't work. I want to fight for myself, so that I can have a decent life for myself. I feel like a burden to my parents, because until now they still pay for my life. Am I a sinful child? If anyone sees this wiki, can you help me? I will fight and work hard and contribute to you. I am sure, I can work and study well for you and your company. Please help me. I hope to have a decent life and be able to pay for my own life and not trouble others, I promise.
